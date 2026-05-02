@@ -1,0 +1,13 @@
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Speech-to-text (local, free)
+openai-whisper
+
+# Audio processing (needed if converting webm → wav)
+pydub
+
+# Google Calendar (optional but kept for your feature)
+google-api-python-client>=2.120.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0
